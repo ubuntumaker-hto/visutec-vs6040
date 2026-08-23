@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia interativo de utilização da Laser Router Visutec VS6040.">
+  <title>Guia de utilização | Visutec VS6040</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span><span><strong>Visutec VS6040</strong><small>Guia interativo</small></span></a>
+      <nav class="main-nav" aria-label="Navegação do guia">
+        <a href="index.html">Hub</a>
+        <a href="#operacoes">Operações</a>
+        <a href="#preparacao">Preparação</a>
+        <a href="#execucao">Execução</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="guide-hero">
+      <div class="container guide-hero-grid">
+        <div>
+          <span class="eyebrow">Guia rápido · versão web</span>
+          <h1>Utilização da Laser Router</h1>
+          <p class="lead">Conteúdo reorganizado a partir do guia rápido da máquina, mantendo o fluxo de preparação e operação.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#equipamento">Começar</a>
+            <a class="button secondary" href="docs/guia-rapido-vs6040.pdf" target="_blank" rel="noopener">Ver PDF original</a>
+          </div>
+        </div>
+        <img class="guide-machine" src="assets/images/manual/visutec-vs6040.png" alt="Visutec VS6040">
+      </div>
+    </section>
+
+    <div class="container guide-layout">
+      <aside class="toc" aria-label="Índice">
+        <strong>Neste guia</strong>
+        <a href="#equipamento">1. Equipamento</a>
+        <a href="#software">2. Softwares</a>
+        <a href="#operacoes">3. Operações</a>
+        <a href="#exemplos">4. Exemplos</a>
+        <a href="#preparacao">5. Preparar o arquivo</a>
+        <a href="#execucao">6. Executar na máquina</a>
+      </aside>
+
+      <article class="guide-content">
+        <section id="equipamento" class="guide-section">
+          <span class="step-label">01</span>
+          <h2>Dados do equipamento</h2>
+          <div class="info-grid">
+            <div class="info-box"><span>Fabricante</span><strong>Visutec</strong></div>
+            <div class="info-box"><span>Modelo</span><strong>VS6040</strong></div>
+          </div>
+          <div class="link-list">
+            <a href="https://www.visutec.com.br/produto/maquina-router-laser-cnc-vs6040-corte-e-gravacao-60x40cm-60w" target="_blank" rel="noopener"><span>Página do equipamento e características</span><b>↗</b></a>
+            <a href="https://youtu.be/LFfjITQCGYI" target="_blank" rel="noopener"><span>Vídeo explicativo 1</span><b>▶</b></a>
+            <a href="https://youtu.be/M9aVa1hrHuE" target="_blank" rel="noopener"><span>Vídeo explicativo 2</span><b>▶</b></a>
+          </div>
+        </section>
+
+        <section id="software" class="guide-section">
+          <span class="step-label">02</span>
+          <h2>Softwares</h2>
+          <div class="software-grid">
+            <article class="software-card">
+              <span class="software-kicker">Criação de modelos</span>
+              <h3>Inkscape</h3>
+              <p>Utilizado para preparar os desenhos vetoriais e separar as operações por cor e camada.</p>
+              <div class="mini-links">
+                <a href="https://inkscape.org/pt-br/" target="_blank" rel="noopener">Instalar Inkscape ↗</a>
+                <a href="https://youtu.be/F2U58onWOFM" target="_blank" rel="noopener">Como fazer um chaveiro ▶</a>
+                <a href="https://youtu.be/8cnUsc6kTrw" target="_blank" rel="noopener">Como vetorizar uma imagem ▶</a>
+                <a href="https://youtu.be/QF-OTVGK5Eo" target="_blank" rel="noopener">Separar elementos para corte ▶</a>
+              </div>
+            </article>
+            <article class="software-card">
+              <span class="software-kicker">Controle da máquina</span>
+              <h3>K40 Whisperer</h3>
+              <p>Software utilizado no guia para conexão e execução das operações da laser.</p>
+              <div class="mini-links">
+                <a href="https://danielmoreno.com.br/k40-whisperer/" target="_blank" rel="noopener">Informações e instalação ↗</a>
+                <a href="https://youtu.be/9wYvbenigtk" target="_blank" rel="noopener">Como usar o K40 ▶</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="operacoes" class="guide-section">
+          <span class="step-label">03</span>
+          <h2>Operações básicas</h2>
+          <p>O guia diferencia três tipos de operação e utiliza cores específicas no K40/Inkscape.</p>
+          <div class="operation-grid">
+            <article class="operation-card cut">
+              <span class="op-color"></span><h3>Corte vetorial</h3>
+              <p>Recorte de materiais.</p>
+              <dl><div><dt>Potência indicada no guia</dt><dd>até 85% (MDF típico)</dd></div><div><dt>Velocidade</dt><dd>10 a 40 mm/s</dd></div><div><dt>Cor</dt><dd>Vermelho</dd></div></dl>
+            </article>
+            <article class="operation-card vector">
+              <span class="op-color"></span><h3>Gravação vetorial</h3>
+              <p>Desenho na superfície.</p>
+              <dl><div><dt>Potência indicada no guia</dt><dd>até 45% (MDF típico)</dd></div><div><dt>Velocidade</dt><dd>150 a 200 mm/s</dd></div><div><dt>Cor</dt><dd>Azul</dd></div></dl>
+            </article>
+            <article class="operation-card raster">
+              <span class="op-color"></span><h3>Gravação raster</h3>
+              <p>Gravação de imagens bitmap/JPG na superfície.</p>
+              <dl><div><dt>Potência indicada no guia</dt><dd>até 45% (MDF típico)</dd></div><div><dt>Velocidade</dt><dd>5 a 30 mm/s</dd></div><div><dt>Cor</dt><dd>Preto</dd></div></dl>
+            </article>
+          </div>
+          <div class="notice"><strong>Atenção:</strong> o guia ressalta que é comum combinar as três técnicas no mesmo projeto.</div>
+        </section>
+
+        <section id="exemplos" class="guide-section">
+          <span class="step-label">04</span>
+          <h2>Exemplo de teste de parâmetros</h2>
+          <div class="example-pair">
+            <figure><img src="assets/images/manual/padrao-mdf-exemplo.png" alt="Desenho de teste de parâmetros em MDF"><figcaption>Arquivo com gravação vetorial, raster e corte.</figcaption></figure>
+            <figure><img src="assets/images/manual/resultado-mdf.png" alt="Resultado físico do teste em MDF"><figcaption>Resultado final apresentado no guia.</figcaption></figure>
+          </div>
+
+          <h3 class="gallery-title">Referências visuais das três técnicas</h3>
+          <div class="tech-gallery">
+            <div class="gallery-group"><h4>Gravação raster</h4><div class="gallery-row"><img src="assets/images/manual/exemplo-010.png" alt="Exemplo de gravação raster"><img src="assets/images/manual/exemplo-011.png" alt="Exemplo de gravação raster"><img src="assets/images/manual/exemplo-012.png" alt="Exemplo de gravação raster"></div></div>
+            <div class="gallery-group"><h4>Gravação vetorial</h4><div class="gallery-row"><img src="assets/images/manual/exemplo-013.png" alt="Exemplo de gravação vetorial"><img src="assets/images/manual/exemplo-014.png" alt="Exemplo de gravação vetorial"><img src="assets/images/manual/exemplo-015.png" alt="Exemplo de gravação vetorial"></div></div>
+            <div class="gallery-group"><h4>Corte vetorial</h4><div class="gallery-row"><img src="assets/images/manual/exemplo-016.png" alt="Exemplo de corte vetorial"><img src="assets/images/manual/exemplo-017.png" alt="Exemplo de corte vetorial"><img src="assets/images/manual/exemplo-018.png" alt="Exemplo de corte vetorial"></div></div>
+          </div>
+        </section>
+
+        <section id="preparacao" class="guide-section">
+          <span class="step-label">05</span>
+          <h2>Preparar o arquivo no Inkscape</h2>
+          <div class="size-box"><strong>Tamanhos de MDF listados no guia</strong><span>A5 — 21 × 13,8 cm × 3 mm</span><span>40 × 30 cm × 3 mm</span><span>60 × 40 cm × 3 mm</span></div>
+          <ol class="procedure">
+            <li><span>1</span><p>Defina o tamanho que a impressão irá ocupar.</p></li>
+            <li><span>2</span><p>Abra o arquivo de trabalho em formato <code>.svg</code>.</p></li>
+            <li><span>3</span><p>Dimensione o documento para um dos tamanhos padronizados.</p></li>
+            <li><span>4</span><p>Crie três camadas: <strong>corte</strong>, <strong>gravação vetorial</strong> e <strong>gravação raster</strong> (opcional).</p></li>
+            <li><span>5</span><p>Use <strong class="red-text">vermelho</strong> para corte, <strong class="blue-text">azul</strong> para gravação vetorial e <strong>preto</strong> para gravação raster.</p></li>
+            <li><span>6</span><p>Separe os objetos nas respectivas camadas.</p></li>
+            <li><span>7</span><p>Exiba apenas as camadas que pretende trabalhar em cada etapa e oculte as demais.</p></li>
+            <li><span>8</span><p>Salve o desenho em <code>.svg</code>.</p></li>
+          </ol>
+        </section>
+
+        <section id="execucao" class="guide-section">
+          <span class="step-label">06</span>
+          <h2>Conectar e executar</h2>
+          <ol class="procedure compact">
+            <li><span>9</span><p>Conecte a Laser Router ao computador com o K40 instalado.</p></li>
+            <li><span>10</span><p>Conecte o pendrive (chave de hardware) em uma porta USB.</p></li>
+            <li><span>11</span><p>Ligue estabilizador de tensão, bomba d'água, ventilação e equipamento.</p></li>
+            <li><span>12</span><p>Se necessário, alinhe a altura do laser e posicione o cabeçote no ponto inicial da impressão.</p></li>
+            <li><span>13</span><p>Abra o K40 Whisperer e clique em <strong>conectar</strong>.</p></li>
+            <li><span>14</span><p>Abra o desenho em formato <code>.svg</code>.</p></li>
+            <li><span>15</span><p>Escolha corte, gravação vetorial ou raster, insira a velocidade e execute a operação correspondente.</p></li>
+          </ol>
+          <div class="notice warning"><strong>Atenção:</strong> segundo o guia, o software realiza uma operação por vez.</div>
+          <div class="guide-actions">
+            <a class="button secondary" href="https://drive.google.com/file/d/1v_dbutIIONAsH1YcZBTNC8OUuf5e8gKI/view?usp=sharing" target="_blank" rel="noopener">Dicas adicionais ↗</a>
+            <a class="button primary" href="docs/guia-rapido-vs6040.pdf" target="_blank" rel="noopener">Abrir PDF original</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-row"><a href="index.html">← Voltar ao hub</a><span>Guia rápido · Visutec VS6040</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

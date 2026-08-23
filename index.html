@@ -1,27 +1,154 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Visutec VS6040 | Hub de Recursos</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hub de recursos para a cortadora e gravadora laser Visutec VS6040.">
+  <title>Visutec VS6040 | Hub de Recursos</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="Página inicial">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span><strong>Visutec VS6040</strong><small>Hub de recursos</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#documentacao">Documentação</a>
+        <a href="#calibracao">Calibração</a>
+        <a href="#ferramentas">Ferramentas</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <h1>Visutec VS6040</h1>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Corte e gravação a laser</span>
+          <h1>Recursos para a <span>Visutec VS6040</span></h1>
+          <p class="lead">Documentação, padrões de calibração e ferramentas para preparar arquivos e operar a cortadora laser.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="guia.html">Abrir guia interativo</a>
+            <a class="button secondary" href="docs/guia-rapido-vs6040.pdf" target="_blank" rel="noopener">Abrir PDF original</a>
+          </div>
+        </div>
+        <div class="machine-card">
+          <img src="assets/images/manual/visutec-vs6040.png" alt="Cortadora e gravadora laser Visutec VS6040">
+        </div>
+      </div>
+    </section>
 
-        <p>
-            Hub de recursos para corte e gravação a laser.
-        </p>
+    <section id="documentacao" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Documentação</span>
+          <h2>Aprenda a utilizar a máquina</h2>
+          <p>O guia original foi reorganizado em uma página navegável, com links diretos, imagens e procedimentos.</p>
+        </div>
 
-        <p>
-            Site em construção.
-        </p>
-    </main>
+        <article class="feature-card">
+          <div class="feature-copy">
+            <span class="tag">Guia rápido</span>
+            <h3>Guia interativo de utilização da Laser Router</h3>
+            <p>Dados do equipamento, Inkscape, K40 Whisperer, operações de corte e gravação, preparação do SVG e sequência de operação.</p>
+            <div class="card-actions">
+              <a class="button primary" href="guia.html">Ler guia</a>
+              <a class="text-link" href="docs/guia-rapido-vs6040.pdf" target="_blank" rel="noopener">PDF original ↗</a>
+            </div>
+          </div>
+          <img src="assets/images/manual/resultado-mdf.png" alt="Exemplo de teste de gravação e corte em MDF">
+        </article>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section id="calibracao" class="section alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Calibração</span>
+          <h2>Padrões prontos para uso</h2>
+          <p>Arquivos SVG para ajuste da máquina e comparação de parâmetros de processamento.</p>
+        </div>
 
+        <div class="resource-grid three">
+          <article class="resource-card">
+            <div class="svg-preview"><img src="calibracao/distancia-focal.svg" alt="Prévia do padrão de calibração da distância focal"></div>
+            <div class="resource-body">
+              <span class="tag">Foco</span>
+              <h3>Distância focal</h3>
+              <p>Padrão para determinar a altura de foco mais adequada do laser.</p>
+              <a class="button small" href="calibracao/distancia-focal.svg" target="_blank" rel="noopener">Abrir SVG</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <div class="svg-preview"><img src="calibracao/papelao.svg" alt="Prévia do padrão de calibração para papelão"></div>
+            <div class="resource-body">
+              <span class="tag">Material</span>
+              <h3>Papelão</h3>
+              <p>Teste comparativo de corte, gravação vetorial e gravação raster.</p>
+              <a class="button small" href="calibracao/papelao.svg" target="_blank" rel="noopener">Abrir SVG</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <div class="svg-preview"><img src="calibracao/eva.svg" alt="Prévia do padrão de calibração para EVA"></div>
+            <div class="resource-body">
+              <span class="tag">Material</span>
+              <h3>EVA</h3>
+              <p>Teste comparativo de corte, gravação vetorial e gravação raster.</p>
+              <a class="button small" href="calibracao/eva.svg" target="_blank" rel="noopener">Abrir SVG</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ferramentas" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Ferramentas</span>
+          <h2>Geradores e utilitários</h2>
+          <p>Ferramentas web independentes que geram arquivos prontos para o fluxo de trabalho da laser.</p>
+        </div>
+
+        <div class="resource-grid two">
+          <article class="tool-card">
+            <div class="tool-icon">Aa</div>
+            <div>
+              <span class="tag">Gerador</span>
+              <h3>Chaveiro com nome</h3>
+              <p>Criação automática de chaveiros personalizados em SVG.</p>
+              <a class="button small disabled" href="#" aria-disabled="true" data-coming-soon>Adicionar link</a>
+            </div>
+          </article>
+
+          <article class="tool-card">
+            <div class="tool-icon">☺</div>
+            <div>
+              <span class="tag">Gerador</span>
+              <h3>Chaveiro com emojis</h3>
+              <p>Combine texto, contorno e biblioteca de ícones para gerar o chaveiro.</p>
+              <a class="button small disabled" href="#" aria-disabled="true" data-coming-soon>Adicionar link</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="future-card">
+          <strong>Hub em expansão</strong>
+          <p>Novos padrões, geradores, materiais e procedimentos podem ser adicionados como novos cards sem alterar a estrutura da página.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Visutec VS6040 · Hub de recursos</span>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>

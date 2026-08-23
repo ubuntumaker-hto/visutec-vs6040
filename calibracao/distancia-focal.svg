@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="148mm"
+   viewBox="0 0 210 148"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3 (1:1.3+202307231459+0e150ed6c4)"
+   sodipodi:docname="padrão calibração - distancia focal laser.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.29858596"
+     inkscape:cx="1091.8129"
+     inkscape:cy="365.05401"
+     inkscape:window-width="1366"
+     inkscape:window-height="656"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g59">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="210"
+       height="148"
+       id="page24"
+       margin="0"
+       bleed="0"
+       inkscape:label="Padrão" />
+    <inkscape:page
+       x="220"
+       y="0"
+       width="210"
+       height="148.00002"
+       id="page25"
+       inkscape:label="Instruções" />
+    <inkscape:page
+       x="440"
+       y="0"
+       width="210"
+       height="148.00002"
+       id="page46"
+       inkscape:label="Esquema" />
+    <inkscape:page
+       x="660"
+       y="0"
+       width="210"
+       height="148.00002"
+       id="page59"
+       inkscape:label="Padrão de altura" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker58"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path58" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <linearGradient
+       id="swatch25"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#0300ff;stop-opacity:1;"
+         offset="0"
+         id="stop25" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer14"
+     inkscape:label="Instruções">
+    <g
+       id="g59"
+       style="display:inline"
+       inkscape:label="Como realizar a calibração - pag2">
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:#554400;fill-opacity:1;stroke:#0997fb;stroke-width:0.265;stroke-dasharray:none;stroke-opacity:0.235294"
+         x="224.21571"
+         y="14.799981"
+         id="text25"><tspan
+           sodipodi:role="line"
+           id="tspan25"
+           style="fill:#554400;fill-opacity:1;stroke:#0997fb;stroke-width:0.265;stroke-dasharray:none;stroke-opacity:0.235294"
+           x="224.21571"
+           y="14.799981">Como realizar a calibração da distancia focal:</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.22556px;fill:#2b2200;fill-opacity:1;stroke:#0904fb;stroke-width:0.245334;stroke-dasharray:none;stroke-opacity:0.235294"
+         x="243.19238"
+         y="25.514898"
+         id="text26"
+         transform="scale(0.92533944,1.0806845)"><tspan
+           sodipodi:role="line"
+           id="tspan26"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="25.514898">1) Carregue um MDF A5 e faça o alinhamento da origem</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="32.046852"
+           id="tspan37">2) Ajuste a altura da mesa na posição padrão com o gabarito. Esta será a posição</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="38.5788"
+           id="tspan38">central </tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="45.110752"
+           id="tspan27">3) No documento, alterar os campos &quot;Calibrado por&quot; e &quot;Data de calibração&quot; com</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="51.6427"
+           id="tspan28">as informações atualizadas</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="58.174652"
+           id="tspan29">4) Deixar somente a camada &quot;Texto&quot; Visivel, exportar o SVG, carregar</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="64.706596"
+           id="tspan30">no K40 e realizar a gravação</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="71.238548"
+           id="tspan32">5) Exibir a camada Padrao 1, recarregar o documento no K40 e realizar a gravação</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="77.7705"
+           id="tspan33">6) Abaixar a altura da mesa aproximadamente 1mm</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="84.302452"
+           id="tspan39">7) Neste documento exiba SOMENTE a camada Padrão 2, salve e recarregue </tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="90.834396"
+           id="tspan34">o documento novamente no K40 (recarregar documento). Realize nova gravação</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="97.366348"
+           id="tspan41">8) Repita os passos 6 e 7 até o Padrão 5.</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="103.8983"
+           id="tspan42">9) Volte para a posição central (passo 2)</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="110.43025"
+           id="tspan43">10) Repita os procedimentos 6 e 7, agora subindo a altura da mesa em passos de</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="116.9622"
+           id="tspan44">1mm.</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="123.49415"
+           id="tspan45">11) Repita os passos 9 e 10 até o padrão 10.</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="130.02611"
+           id="tspan46">12) Grave os padrões 11 a 13 na altura calibrada do laser</tspan><tspan
+           sodipodi:role="line"
+           style="fill:#2b2200;stroke:#0904fb;stroke-width:0.245334;stroke-opacity:0.235294"
+           x="243.19238"
+           y="136.55806"
+           id="tspan35" /></text>
+    </g>
+    <g
+       id="g62"
+       transform="translate(0.25517376,31.750001)">
+      <rect
+         style="fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.5;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect59"
+         width="120"
+         height="15"
+         x="667.8031"
+         y="9.1485071" />
+      <text
+         xml:space="preserve"
+         style="font-size:4.23333px;fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.2;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         x="681.60547"
+         y="15.206736"
+         id="text59"><tspan
+           sodipodi:role="line"
+           id="tspan59"
+           style="font-size:4.23333px;stroke:#0000ff;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+           x="681.60547"
+           y="15.206736">Padrão de altura - Antes de realizar o corte,</tspan><tspan
+           sodipodi:role="line"
+           style="font-size:4.23333px;stroke:#0000ff;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+           x="681.60547"
+           y="20.498398"
+           id="tspan60">ajuste a mesa na altura deste padrão</tspan></text>
+    </g>
+    <rect
+       style="fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.5;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect59-1"
+       width="59.645782"
+       height="15.145782"
+       x="667.98541"
+       y="64.735466" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.97712px;fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.140652;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       x="946.89191"
+       y="50.298267"
+       id="text59-1"
+       transform="scale(0.70806631,1.4122971)"><tspan
+         sodipodi:role="line"
+         id="tspan59-5"
+         style="font-size:2.97712px;stroke:#0000ff;stroke-width:0.140652;stroke-dasharray:none;stroke-opacity:1"
+         x="946.89191"
+         y="50.298267">Padrão de altura - Antes de realizar o corte,</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.97712px;stroke:#0000ff;stroke-width:0.140652;stroke-dasharray:none;stroke-opacity:1"
+         x="946.89191"
+         y="54.019669"
+         id="tspan60-9">ajuste a mesa na altura deste padrão</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;fill:#917c6f;fill-opacity:0.503418;stroke:#0cc8b1;stroke-width:0.2;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       x="668.87787"
+       y="16.463688"
+       id="text62"><tspan
+         sodipodi:role="line"
+         id="tspan62"
+         style="fill:#917c6f;stroke:#0cc8b1;stroke-width:0.2;stroke-opacity:1"
+         x="668.87787"
+         y="16.463688">Ajuste a altura do padrão acima com o valor obtido na calibração e</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#917c6f;stroke:#0cc8b1;stroke-width:0.2;stroke-opacity:1"
+         x="668.87787"
+         y="21.75535"
+         id="tspan63">faça o corte o padrão de calibração</tspan></text>
+    <circle
+       style="fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.2;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path63"
+       cx="782.13245"
+       cy="48.39851"
+       r="2.7217166" />
+    <circle
+       style="fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.2;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path63-0"
+       cx="723.01733"
+       cy="72.308357"
+       r="2.7217166" />
+    <rect
+       style="fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.5;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect59-1-4"
+       width="59.645782"
+       height="15.145782"
+       x="731.75006"
+       y="65.000031" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.97712px;fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.140652;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       x="1036.9464"
+       y="50.485603"
+       id="text59-1-4"
+       transform="scale(0.70806631,1.4122971)"><tspan
+         sodipodi:role="line"
+         id="tspan59-5-7"
+         style="font-size:2.97712px;stroke:#0000ff;stroke-width:0.140652;stroke-dasharray:none;stroke-opacity:1"
+         x="1036.9464"
+         y="50.485603">Padrão de altura - Antes de realizar o corte,</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.97712px;stroke:#0000ff;stroke-width:0.140652;stroke-dasharray:none;stroke-opacity:1"
+         x="1036.9464"
+         y="54.207005"
+         id="tspan60-9-6">ajuste a mesa na altura deste padrão</tspan></text>
+    <circle
+       style="fill:none;fill-opacity:0.503418;stroke:#ff0000;stroke-width:0.2;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path63-0-3"
+       cx="786.78198"
+       cy="72.572922"
+       r="2.7217166" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer13"
+     inkscape:label="Esquema" />
+  <g
+     inkscape:label="Textos"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       x="57.176598"
+       y="13.291366"
+       id="text2"
+       sodipodi:insensitive="true"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="stroke-width:0.264583"
+         x="57.176598"
+         y="13.291366">Calibração - Distância Focal Laser</tspan></text>
+    <g
+       id="g23"
+       sodipodi:insensitive="true">
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="27.816919"
+         y="102.85596"
+         id="text8"><tspan
+           sodipodi:role="line"
+           id="tspan8"
+           style="stroke-width:0.264583"
+           x="27.816919"
+           y="102.85596">6</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="66.063477"
+         y="102.93588"
+         id="text9"><tspan
+           sodipodi:role="line"
+           id="tspan9"
+           style="stroke-width:0.264583"
+           x="66.063477"
+           y="102.93588">7</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="104.27281"
+         y="102.85596"
+         id="text10"><tspan
+           sodipodi:role="line"
+           id="tspan10"
+           style="stroke-width:0.264583"
+           x="104.27281"
+           y="102.85596">8</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="142.50972"
+         y="102.85596"
+         id="text11"><tspan
+           sodipodi:role="line"
+           id="tspan11"
+           style="stroke-width:0.264583"
+           x="142.50972"
+           y="102.85596">9</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="178.78845"
+         y="102.85596"
+         id="text12"><tspan
+           sodipodi:role="line"
+           id="tspan12"
+           style="stroke-width:0.264583"
+           x="178.78845"
+           y="102.85596">10</tspan></text>
+    </g>
+    <g
+       id="g17"
+       transform="translate(0,-19.049999)"
+       sodipodi:insensitive="true">
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="26.61998"
+         y="76.057411"
+         id="text3"><tspan
+           sodipodi:role="line"
+           id="tspan3"
+           style="stroke-width:0.264583"
+           x="26.61998"
+           y="76.057411">1</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="65.027138"
+         y="76.09462"
+         id="text4"><tspan
+           sodipodi:role="line"
+           id="tspan4"
+           style="stroke-width:0.264583"
+           x="65.027138"
+           y="76.09462">2</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="103.37367"
+         y="76.054657"
+         id="text5"><tspan
+           sodipodi:role="line"
+           id="tspan5"
+           style="stroke-width:0.264583"
+           x="103.37367"
+           y="76.054657">3</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="141.98753"
+         y="76.057411"
+         id="text6"><tspan
+           sodipodi:role="line"
+           id="tspan6"
+           style="stroke-width:0.264583"
+           x="141.98753"
+           y="76.057411">4</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="180.5766"
+         y="76.017448"
+         id="text7"><tspan
+           sodipodi:role="line"
+           id="tspan7"
+           style="stroke-width:0.264583"
+           x="180.5766"
+           y="76.017448">5</tspan></text>
+    </g>
+    <g
+       id="g24"
+       style="display:inline"
+       sodipodi:insensitive="true">
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="100.59229"
+         y="145.67111"
+         id="text15"><tspan
+           sodipodi:role="line"
+           id="tspan15"
+           style="stroke-width:0.264583"
+           x="100.59229"
+           y="145.67111">13</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="24.191515"
+         y="145.75104"
+         id="text13"><tspan
+           sodipodi:role="line"
+           id="tspan13"
+           style="stroke-width:0.264583"
+           x="24.191515"
+           y="145.75104">11</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+         x="62.431179"
+         y="145.75104"
+         id="text14"><tspan
+           sodipodi:role="line"
+           id="tspan14"
+           style="stroke-width:0.264583"
+           x="62.431179"
+           y="145.75104">12</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       x="148.73061"
+       y="119.26205"
+       id="text24"
+       inkscape:label="Calibrado por:"><tspan
+         sodipodi:role="line"
+         id="tspan24"
+         style="stroke-width:0.264583"
+         x="148.73061"
+         y="119.26205">Calibrado por:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       x="145.43158"
+       y="134.49918"
+       id="text24-2"
+       inkscape:label="Data:"><tspan
+         sodipodi:role="line"
+         id="tspan24-0"
+         style="stroke-width:0.264583"
+         x="145.43158"
+         y="134.49918">Data calibração:</tspan></text>
+    <rect
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="rect22"
+       width="81.919472"
+       height="37.604767"
+       x="127.54432"
+       y="110.37573"
+       sodipodi:insensitive="true" />
+    <g
+       id="g48"
+       transform="translate(-17.940492,-21.68822)" />
+    <g
+       id="g58">
+      <g
+         id="g49"
+         transform="translate(0,15.875)">
+        <rect
+           style="fill:#666666;fill-opacity:1;stroke:#0300ff;stroke-width:0.183354;stroke-dasharray:none"
+           id="rect46"
+           width="118.56748"
+           height="12.205235"
+           x="454.00281"
+           y="76.700386" />
+        <text
+           xml:space="preserve"
+           style="font-size:5.64444px;fill:#666666;fill-opacity:1;stroke:#0300ff;stroke-width:0.264999;stroke-dasharray:none"
+           x="539.90302"
+           y="84.938698"
+           id="text47"><tspan
+             sodipodi:role="line"
+             id="tspan47"
+             style="fill:#f2f2f2;stroke:#ffffff;stroke-width:0.265;stroke-opacity:1"
+             x="539.90302"
+             y="84.938698">MESA</tspan></text>
+      </g>
+      <rect
+         style="display:inline;fill:#d4aa00;fill-opacity:1;stroke:#000000;stroke-width:0.147239;stroke-dasharray:none;stroke-opacity:1"
+         id="rect47"
+         width="109.97255"
+         height="4.8910456"
+         x="475.06128"
+         y="109.58994"
+         transform="translate(-17.940492,-21.68822)" />
+      <text
+         xml:space="preserve"
+         style="display:inline;font-size:5.64444px;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+         x="585.46991"
+         y="111.67202"
+         id="text48"
+         transform="translate(-17.940492,-21.68822)"><tspan
+           sodipodi:role="line"
+           id="tspan48"
+           style="fill:#000000;fill-opacity:1;stroke-width:0.265"
+           x="585.46991"
+           y="111.67202">MDF</tspan></text>
+      <text
+         xml:space="preserve"
+         style="display:inline;font-size:5.64444px;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+         x="609.27863"
+         y="122.81274"
+         id="text48-0"
+         transform="translate(-17.940492,-21.68822)"><tspan
+           sodipodi:role="line"
+           id="tspan48-9"
+           style="fill:#000000;fill-opacity:1;stroke-width:0.265"
+           x="609.27863"
+           y="122.81274">Altura da mesa</tspan></text>
+      <path
+         sodipodi:type="star"
+         style="fill:#6c5d53;fill-opacity:0.50341797;stroke:#000000;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+         id="path49"
+         inkscape:flatsided="false"
+         sodipodi:sides="3"
+         sodipodi:cx="503.02951"
+         sodipodi:cy="29.145079"
+         sodipodi:r1="18.12965"
+         sodipodi:r2="9.0648251"
+         sodipodi:arg1="0.53059631"
+         sodipodi:arg2="1.5777939"
+         inkscape:rounded="0"
+         inkscape:randomized="0"
+         d="m 518.66643,38.319547 -15.70035,-0.109865 -15.70035,-0.109866 7.94532,-13.541972 7.94532,-13.541972 7.75503,13.651838 z"
+         inkscape:transform-center-x="0.063437265"
+         inkscape:transform-center-y="-4.4773693"
+         transform="translate(-18.179329,76.607943)" />
+      <path
+         sodipodi:type="star"
+         style="display:inline;fill:#6c5d53;fill-opacity:0.50341797;stroke:#000000;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+         id="path49-4"
+         inkscape:flatsided="false"
+         sodipodi:sides="3"
+         sodipodi:cx="503.02951"
+         sodipodi:cy="29.145079"
+         sodipodi:r1="18.12965"
+         sodipodi:r2="9.0648251"
+         sodipodi:arg1="0.53059631"
+         sodipodi:arg2="1.5777939"
+         inkscape:rounded="0"
+         inkscape:randomized="0"
+         d="m 518.66643,38.319547 -15.70035,-0.109865 -15.70035,-0.109866 7.94532,-13.541972 7.94532,-13.541972 7.75503,13.651838 z"
+         inkscape:transform-center-x="0.063437265"
+         inkscape:transform-center-y="4.477369"
+         transform="matrix(1,0,0,-1,-18.179329,98.339274)" />
+      <path
+         style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 466.98947,88.024167 c 36.71258,0 35.26658,0 35.26658,0"
+         id="path50-4-6" />
+      <g
+         id="g54">
+        <text
+           xml:space="preserve"
+           style="font-size:4.07168px;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="583.20001"
+           y="77.177979"
+           id="text50"
+           transform="scale(0.86461572,1.1565832)"><tspan
+             sodipodi:role="line"
+             id="tspan50"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="77.177979">Padrão 0 - Central</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="583.20001"
+           y="72.72538"
+           id="text50-6"
+           transform="scale(0.86461571,1.1565832)"><tspan
+             sodipodi:role="line"
+             id="tspan50-8"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="72.72538">Padrão 1</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="583.20001"
+           y="68.272781"
+           id="text50-4"
+           transform="scale(0.86461571,1.1565832)"><tspan
+             sodipodi:role="line"
+             id="tspan50-9"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="68.272781">Padrão 2</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="583.20001"
+           y="63.820179"
+           id="text50-7"
+           transform="scale(0.86461571,1.1565832)"><tspan
+             sodipodi:role="line"
+             id="tspan50-1"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="63.820179">Padrão 3</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="583.20001"
+           y="59.367577"
+           id="text50-2"
+           transform="scale(0.86461571,1.1565832)"><tspan
+             sodipodi:role="line"
+             id="tspan50-6"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="59.367577">Padrão 4</tspan><tspan
+             sodipodi:role="line"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="64.457184"
+             id="tspan51" /></text>
+        <text
+           xml:space="preserve"
+           style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="583.20001"
+           y="54.914978"
+           id="text50-2-9"
+           transform="scale(0.86461571,1.1565832)"><tspan
+             sodipodi:role="line"
+             id="tspan50-6-4"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="54.914978">Padrão 5</tspan><tspan
+             sodipodi:role="line"
+             style="stroke-width:0.119024;stroke-dasharray:none"
+             x="583.20001"
+             y="60.004578"
+             id="tspan51-9" /></text>
+        <g
+           id="g53">
+          <g
+             id="g52">
+            <path
+               style="fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 466.98947,67.128868 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 466.98947,72.352693 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-9" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 466.98947,77.576517 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-2" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 466.98947,82.800342 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-4" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.25412,62.101787 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-5" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.25375,92.786663 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-7" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.25375,98.010472 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-9-1" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.25375,103.23429 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-2-1" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.25375,108.45812 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-4-5" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.25375,113.68194 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-4-6-9" />
+            <path
+               style="display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.365;stroke-dasharray:0.73, 0.73;stroke-dashoffset:0;stroke-opacity:1"
+               d="m 467.5184,87.759582 c 36.71258,0 35.26658,0 35.26658,0"
+               id="path50-5-7" />
+          </g>
+          <g
+             id="g51">
+            <text
+               xml:space="preserve"
+               style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+               x="519.27887"
+               y="99.719406"
+               id="text50-6-6"
+               transform="scale(0.86461571,1.1565832)"><tspan
+                 sodipodi:role="line"
+                 id="tspan50-8-5"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="99.719406">Padrão 10</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+               x="519.27887"
+               y="95.2668"
+               id="text50-4-6"
+               transform="scale(0.86461571,1.1565832)"><tspan
+                 sodipodi:role="line"
+                 id="tspan50-9-3"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="95.2668">Padrão 9</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+               x="519.27887"
+               y="90.814194"
+               id="text50-7-9"
+               transform="scale(0.86461571,1.1565832)"><tspan
+                 sodipodi:role="line"
+                 id="tspan50-1-4"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="90.814194">Padrão 8</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+               x="519.27887"
+               y="86.36161"
+               id="text50-2-8"
+               transform="scale(0.86461571,1.1565832)"><tspan
+                 sodipodi:role="line"
+                 id="tspan50-6-1"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="86.36161">Padrão 7</tspan><tspan
+                 sodipodi:role="line"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="91.45121"
+                 id="tspan51-2" /></text>
+            <text
+               xml:space="preserve"
+               style="font-size:4.07168px;display:inline;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.119024;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+               x="519.27887"
+               y="81.909004"
+               id="text50-2-9-9"
+               transform="scale(0.86461571,1.1565832)"><tspan
+                 sodipodi:role="line"
+                 id="tspan50-6-4-3"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="81.909004">Padrão 6</tspan><tspan
+                 sodipodi:role="line"
+                 style="stroke-width:0.119024;stroke-dasharray:none"
+                 x="519.27887"
+                 y="86.998604"
+                 id="tspan51-9-9" /></text>
+          </g>
+        </g>
+        <g
+           id="rect54"
+           transform="translate(0,6.8791668)">
+          <path
+             style="color:#000000;fill:#806600;fill-opacity:0.503418;-inkscape-stroke:none"
+             d="m 466.57617,14.679403 h 36.98672 V 52.93886 h -36.98672 z"
+             id="path55" />
+          <path
+             style="color:#000000;fill:#000000;-inkscape-stroke:none"
+             d="m 466.49414,14.597656 v 0.08203 38.341796 h 37.15039 V 14.597656 Z m 0.16406,0.164063 h 36.82227 v 38.09375 H 466.6582 Z"
+             id="path56" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-size:5.64444px;fill:#6c5d53;fill-opacity:0.503418;stroke:#000000;stroke-width:0.165;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           x="476.69452"
+           y="43.348217"
+           id="text54"><tspan
+             sodipodi:role="line"
+             id="tspan54"
+             style="stroke-width:0.165"
+             x="476.69452"
+             y="43.348217">Laser</tspan></text>
+        <path
+           style="fill:#806600;fill-opacity:0.503418;stroke:#000000;stroke-width:1.165;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker58);marker-end:url(#Triangle)"
+           d="M 587.71826,77.457561 V 119.66253"
+           id="path57" />
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer12"
+     inkscape:label="Padrão13"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36-4"
+       cx="104.26752"
+       cy="124.93439"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer11"
+     inkscape:label="Padrão12"
+     sodipodi:insensitive="true">
+    <circle
+       style="display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-1-6"
+       cx="66.049904"
+       cy="124.93439"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer10"
+     inkscape:label="Padrão11"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-3-3"
+       cx="27.832289"
+       cy="124.93439"
+       r="15" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer9"
+     inkscape:label="Padrão10"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36-0-1"
+       cx="182.50226"
+       cy="80.590523"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer8"
+     inkscape:label="Padrão9"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36-1-6"
+       cx="144.28464"
+       cy="80.590523"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer7"
+     inkscape:label="Padrão8"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36-3"
+       cx="106.06702"
+       cy="80.590523"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="Padrão7"
+     sodipodi:insensitive="true"
+     style="display:inline">
+    <circle
+       style="display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-1-9"
+       cx="67.849411"
+       cy="80.590523"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="Padrão6"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-3-2"
+       cx="29.631794"
+       cy="80.590523"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Padrão5"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36-0"
+       cx="181.43523"
+       cy="36.176826"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Padrão4"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36-1"
+       cx="143.21761"
+       cy="36.176826"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="g1"
+     inkscape:label="Padrão3"
+     sodipodi:insensitive="true">
+    <circle
+       style="display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-36"
+       cx="105"
+       cy="36.176826"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="g2"
+     inkscape:label="Padrão2"
+     sodipodi:insensitive="true"
+     style="display:inline">
+    <circle
+       style="display:inline;fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-1"
+       cx="66.782387"
+       cy="36.176826"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Padrão1"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#0300ff;stroke-width:0.264583"
+       id="path2-3"
+       cx="28.56477"
+       cy="36.176826"
+       r="15"
+       sodipodi:insensitive="true" />
+  </g>
+</svg>

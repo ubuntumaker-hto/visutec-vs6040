@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="148mm"
+   viewBox="0 0 210 148"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   sodipodi:docname="Padrão de calibração - Papelão.svg"
+   inkscape:export-filename="padrão teste A5 vector engrave5.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title1441">Padrao teste A5 - ok</title>
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.66365913"
+     inkscape:cx="272.73037"
+     inkscape:cy="290.81194"
+     inkscape:window-width="1366"
+     inkscape:window-height="697"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer5"
+     showguides="false" />
+  <defs
+     id="defs2">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1226">
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g1222"
+         id="use1228" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="Padrão testes"
+     style="display:inline">
+    <g
+       id="g14292"
+       transform="translate(8.1647555,48.891965)"
+       style="display:inline"
+       inkscape:label="Corte">
+      <g
+         id="g14202"
+         transform="translate(0,-3.5880618)"
+         inkscape:label="padrao teste"
+         style="display:inline">
+        <g
+           id="g14595"
+           transform="translate(-0.04520358)"
+           style="display:inline">
+          <text
+             xml:space="preserve"
+             style="font-size:9.17222px;font-family:Carlito;-inkscape-font-specification:Carlito;display:inline;fill:none;stroke:#0000ff;stroke-width:0.499999;stroke-opacity:1"
+             x="2.4598887"
+             y="71.833755"
+             id="text9460-1"
+             inkscape:label="cabeçalho corte"><tspan
+               sodipodi:role="line"
+               id="tspan9458-6"
+               style="font-size:9.17222px;stroke:#0000ff;stroke-width:0.5;stroke-opacity:1"
+               x="0"
+               y="0">Corte (Cutting), Potência: 35% </tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:9.17222px;font-family:Carlito;-inkscape-font-specification:Carlito;display:inline;fill:none;stroke:#0000ff;stroke-width:0.499999;stroke-opacity:1"
+             x="2.5136321"
+             y="82.522217"
+             id="text9460-8-6"
+             inkscape:label="cabeçalho velocidades"><tspan
+               sodipodi:role="line"
+               id="tspan9458-1-5"
+               style="font-size:9.17222px;stroke:#0000ff;stroke-width:0.5;stroke-opacity:1"
+               x="0"
+               y="0">Speed:           5      10    15     25    35     50    70    100 </tspan></text>
+          <g
+             id="g14187"
+             inkscape:label="quadrados15x15"
+             style="display:inline">
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect13897-0"
+               width="14.537497"
+               height="14.537497"
+               x="45.990452"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect13897-0-0"
+               width="14.537497"
+               height="14.537497"
+               x="64.619209"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect14104"
+               width="14.537497"
+               height="14.537497"
+               x="83.247955"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect14106"
+               width="14.537497"
+               height="14.537497"
+               x="101.87671"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect14108"
+               width="14.537497"
+               height="14.537497"
+               x="120.50548"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect14110"
+               width="14.537497"
+               height="14.537497"
+               x="139.13425"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect13897-0-9"
+               width="14.537497"
+               height="14.537497"
+               x="157.76302"
+               y="85.223511" />
+            <rect
+               style="display:inline;fill:none;stroke:#ff0000;stroke-width:0.462503;stroke-opacity:1"
+               id="rect14108-8"
+               width="14.537497"
+               height="14.537497"
+               x="176.39178"
+               y="85.223511" />
+          </g>
+          <text
+             xml:space="preserve"
+             style="font-stretch:extra-condensed;font-size:19.7556px;line-height:1.25;font-family:Algerian;-inkscape-font-specification:'Algerian, Extra-Condensed';font-variant-ligatures:no-contextual;text-align:center;text-anchor:middle;stroke-width:0.264583"
+             x="142.57904"
+             y="65.527336"
+             id="text4108"><tspan
+               sodipodi:role="line"
+               id="tspan4106"
+               style="stroke-width:0.264583"
+               x="142.57904"
+               y="65.527336" /></text>
+        </g>
+      </g>
+      <g
+         inkscape:label="borda"
+         inkscape:groupmode="layer"
+         id="layer1"
+         transform="matrix(1.4206436,0,0,0.70440296,-8.2923845,-48.800715)"
+         style="display:inline">
+        <rect
+           style="fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.558658;stroke-opacity:1"
+           id="rect234"
+           width="147.44135"
+           height="209.44135"
+           x="0.279329"
+           y="0.279329" />
+      </g>
+    </g>
+    <g
+       id="g14202-6"
+       transform="translate(8.1195519,-37.557066)"
+       style="display:inline"
+       inkscape:label="vector engrave">
+      <text
+         xml:space="preserve"
+         style="font-size:8.44177px;font-family:Carlito;-inkscape-font-specification:Carlito;display:inline;fill:none;stroke:#0000ff;stroke-width:0.460181;stroke-opacity:1"
+         x="2.8163195"
+         y="69.234856"
+         id="text9460-1-8"
+         inkscape:label="cabeçalho raster engrave"
+         transform="scale(0.91641574,1.0912078)"><tspan
+           sodipodi:role="line"
+           id="tspan9458-6-2"
+           style="font-size:8.44177px;stroke:#0000ff;stroke-width:0.460182;stroke-opacity:1"
+           x="2.8163195"
+           y="69.234856">Desenho vetorial (Vector Engrave), Potência: 11% </tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.17222px;font-family:Carlito;-inkscape-font-specification:'Carlito, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:none;stroke:#0000ff;stroke-width:0.499999;stroke-opacity:1"
+         x="2.5136321"
+         y="86.226387"
+         id="text9460-8-6-5"
+         inkscape:label="cabeçalho velocidades"><tspan
+           sodipodi:role="line"
+           id="tspan446"
+           x="2.5136321"
+           y="86.226387">Speed:           5      10    25     30    35     40    45     50</tspan></text>
+      <g
+         id="g1224"
+         clip-path="url(#clipPath1226)"
+         style="display:inline">
+        <g
+           inkscape:label="Clip"
+           id="g1222">
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect13897-0-8"
+             width="14.537497"
+             height="14.537497"
+             x="45.990452"
+             y="88.927681"
+             inkscape:label="velocidade 5" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect13897-0-0-9"
+             width="14.537497"
+             height="14.537497"
+             x="64.619209"
+             y="88.927681"
+             inkscape:label="velocidade 10" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect14104-6"
+             width="14.537497"
+             height="14.537497"
+             x="83.247955"
+             y="88.927681"
+             inkscape:label="velocidade 25" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect14106-6"
+             width="14.537497"
+             height="14.537497"
+             x="101.87671"
+             y="88.927681"
+             inkscape:label="velocidade 30" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect14108-82"
+             width="14.537497"
+             height="14.537497"
+             x="120.50548"
+             y="88.927681"
+             inkscape:label="velocidade 35" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect14110-3"
+             width="14.537497"
+             height="14.537497"
+             x="139.13425"
+             y="-103.46518"
+             transform="scale(1,-1)"
+             inkscape:label="velocidade 40" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect13897-0-9-9"
+             width="14.537497"
+             height="14.537497"
+             x="157.76302"
+             y="88.927681"
+             inkscape:label="velocidade 45" />
+          <rect
+             style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.462503;stroke-opacity:1"
+             id="rect14108-8-1"
+             width="14.537497"
+             height="14.537497"
+             x="176.39178"
+             y="88.927681"
+             inkscape:label="velocidade 50" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g14276"
+       transform="translate(5.4469632,50.972661)"
+       style="display:inline"
+       inkscape:label="Raster scan">
+      <text
+         xml:space="preserve"
+         style="font-size:7.05556px;font-family:Carlito;-inkscape-font-specification:Carlito;display:inline;fill:none;stroke:#0000ff;stroke-width:0.499999;stroke-opacity:1"
+         x="4.4532566"
+         y="26.384972"
+         id="text14206"><tspan
+           sodipodi:role="line"
+           id="tspan14204"
+           style="font-size:7.05556px;stroke:#0000ff;stroke-width:0.5;stroke-opacity:1"
+           x="4.4532566"
+           y="26.384972">Gravação Raster (Scan), Velocidade: 180 mm/s </tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.17222px;font-family:Carlito;-inkscape-font-specification:'Carlito, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:none;stroke:#0000ff;stroke-width:0.499999;stroke-opacity:1"
+         x="3.9964373"
+         y="37.073433"
+         id="text14210"
+         inkscape:label="Cabeçalho potencia"><tspan
+           sodipodi:role="line"
+           id="tspan466"
+           x="3.9964373"
+           y="37.073433">Potência:      10     11    12    13     14     15    16     17</tspan></text>
+      <g
+         id="g14261"
+         style="display:inline">
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14212"
+           width="14.537497"
+           height="14.537497"
+           x="47.983818"
+           y="39.774727"
+           inkscape:label="20" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14214"
+           width="14.537497"
+           height="14.537497"
+           x="66.612579"
+           y="39.774727"
+           inkscape:label="30" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14216"
+           width="14.537497"
+           height="14.537497"
+           x="85.241325"
+           y="39.774727"
+           inkscape:label="40" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14218"
+           width="14.537497"
+           height="14.537497"
+           x="103.87008"
+           y="39.774727"
+           inkscape:label="50" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14220"
+           width="14.537497"
+           height="14.537497"
+           x="122.49885"
+           y="39.774727"
+           inkscape:label="60" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14222"
+           width="14.537497"
+           height="14.537497"
+           x="141.12761"
+           y="39.774727"
+           inkscape:label="80" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14224"
+           width="14.537497"
+           height="14.537497"
+           x="159.75638"
+           y="39.774727"
+           inkscape:label="90" />
+        <rect
+           style="display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.462503;stroke-opacity:1"
+           id="rect14226"
+           width="14.537497"
+           height="14.537497"
+           x="178.38515"
+           y="39.774727"
+           inkscape:label="100" />
+      </g>
+    </g>
+    <g
+       inkscape:groupmode="layer"
+       id="layer6"
+       inkscape:label="Cabeçalho"
+       style="display:inline">
+      <text
+         xml:space="preserve"
+         style="font-size:10.5833px;font-family:Carlito;-inkscape-font-specification:Carlito;display:inline;fill:none;stroke:#0000ff;stroke-width:0.499999;stroke-opacity:1"
+         x="62.067356"
+         y="17.99954"
+         id="text8215"><tspan
+           sodipodi:role="line"
+           id="tspan8213"
+           style="font-size:10.5833px;stroke:#0000ff;stroke-width:0.5;stroke-opacity:1"
+           x="62.067356"
+           y="17.99954">Material: Papelão, 3mm</tspan></text>
+      <rect
+         style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.507628;stroke-opacity:1"
+         id="rect14525"
+         width="197.73444"
+         height="19.926046"
+         x="6.132782"
+         y="5.1865706"
+         ry="4.7822514"
+         inkscape:label="cabeçalho" />
+    </g>
+  </g>
+  <metadata
+     id="metadata1439">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Padrao teste A5 - ok</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
